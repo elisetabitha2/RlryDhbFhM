@@ -1,0 +1,12 @@
+```python
+import random
+
+words = ["Hello", "world", "this", "is", "a", "random", "list", "of", "words"]
+random.shuffle(words)
+
+for word in words:
+    if len(word) > 3:
+        print(word.upper())
+    else:
+        print(word.lower())
+```
